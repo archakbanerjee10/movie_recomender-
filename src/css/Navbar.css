@@ -1,0 +1,70 @@
+/* Container for the entire navigation bar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background-color: #141414; /* Dark streaming-style background */
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* Brand / Logo styling */
+.brand-name a {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #e50914; /* Netflix-red accent */
+    text-decoration: none;
+    letter-spacing: 0.5px;
+    transition: opacity 0.2s ease;
+}
+
+.brand-name a:hover {
+    opacity: 0.85;
+}
+
+/* Links container */
+.Navabr-links {
+    display: flex;
+    gap: 1.5rem;
+    align-items: center;
+}
+
+/* Individual Navigation Links */
+.nav-link {
+    color: #e5e5e5;
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: 500;
+    padding: 0.5rem 0.8rem;
+    border-radius: 6px;
+    transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+/* Hover and Active states */
+.nav-link:hover {
+    color: #ffffff;
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 600px) {
+    .navbar {
+        padding: 0.8rem 1rem;
+    }
+
+    .brand-name a {
+        font-size: 1.2rem;
+    }
+
+    .Navabr-links {
+        gap: 0.8rem;
+    }
+
+    .nav-link {
+        font-size: 0.9rem;
+        padding: 0.4rem 0.6rem;
+    }
+}
